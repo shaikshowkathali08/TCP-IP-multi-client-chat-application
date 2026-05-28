@@ -1,15 +1,3 @@
-/*
- * Multi-Client Chat Application - Server
- * Language: C
- * Concepts: TCP/IP Socket Programming, pthread, arrays, structures, pointers
- *
- * Compile:
- *   gcc server.c -o server -pthread
- *
- * Run:
- *   ./server
- */
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
