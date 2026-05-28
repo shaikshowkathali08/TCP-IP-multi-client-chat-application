@@ -1,15 +1,3 @@
-/*
- * Multi-Client Chat Application - Client
- * Language: C
- * Concepts: TCP/IP Socket Programming, pthread, pointers
- *
- * Compile:
- *   gcc client.c -o client -pthread
- *
- * Run:
- *   ./client
- */
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
